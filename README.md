@@ -240,3 +240,11 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 ---
 
 DeepDemand bridges theory-driven travel demand modelling and modern deep learning, enabling interpretable, scalable, and policy-relevant national-scale traffic forecasting.
+
+---
+
+# 7. Meet the author
+
+Built by **Yue Li**, a researcher in urban data science and AI at the University of Cambridge. Papers, code, talks and demos are collected at **[yueli.dev](https://yueli.dev)**.
+
+Project page: [yueli.dev/projects/deepdemand](https://yueli.dev/projects/deepdemand/)
